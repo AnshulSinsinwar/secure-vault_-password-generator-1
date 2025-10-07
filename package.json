@@ -1,0 +1,24 @@
+{
+  "name": "nextjs-password-vault",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@google/genai": "^0.14.0",
+    "mongodb": "^6.5.0",
+    "next": "14.2.3",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@types/node": "24.7.0",
+    "@types/react": "19.2.2",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.3"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Secure Vault: Password Generator",
+  "description": "A client-side application to generate strong, unique passwords and store them securely in an encrypted local vault. Features include customizable password generation, a searchable vault, and client-side encryption to ensure privacy.",
+  "requestFramePermissions": []
+}
